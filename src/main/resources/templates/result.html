@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Meter Calculation Result</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 20px;
+        }
+        h1 {
+            color: #333;
+        }
+        .result-box {
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 5px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            margin-top: 20px;
+        }
+        .result-box p {
+            font-size: 16px;
+            margin: 8px 0;
+        }
+        a {
+            display: inline-block;
+            margin-top: 15px;
+            padding: 10px 15px;
+            background-color: #007bff;
+            color: #fff;
+            text-decoration: none;
+            border-radius: 4px;
+        }
+        a:hover {
+            background-color: #0056b3;
+        }
+    </style>
+</head>
+<body>
+    <h1>Meter Bill Calculation Result</h1>
+    <div class="result-box">
+        <p><strong>Sub Meter Units Used:</strong> <span th:text="${subUnits}"></span></p>
+        <p><strong>Rate per Unit:</strong> <span th:text="${ratePerUnit}"></span></p>
+        <p><strong>Rented Person’s Bill:</strong> <span th:text="${rentBill}"></span></p>
+        <p><strong>Owner’s Bill:</strong> <span th:text="${ownerBill}"></span></p>
+    </div>
+    <a href="/">Calculate Again</a>
+</body>
+</html>
